@@ -42,7 +42,7 @@ jobs:
         run: rm -f .claude/settings.json .claude/settings.local.json
 
       - name: Review AGENTS.md and rules/
-        uses: anthropics/claude-code-action@16f9f71ab9c490faf367f94dd294897edc25be33 # v1.0.261
+        uses: anthropics/claude-code-action@8691f69327002595490e21392d8cf8d0308763df # v1.0.294
         env:
           CLAUDE_CODE_MAX_OUTPUT_TOKENS: 48000
         with:
